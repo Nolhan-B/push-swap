@@ -1,0 +1,30 @@
+{
+  "section": "42",
+  "title": "push_swap",
+  "featured": false,
+  "period": "2026-01",
+  "stack": [
+    "C"
+  ],
+  "tags": [
+    "systemes"
+  ],
+  "fr": {
+    "context": "42",
+    "tagline": "Trier deux piles avec le moins d'opérations possible.",
+    "description": "Algorithmes de tri adaptés à la taille de l'entrée, sous un jeu d'opérations très restreint.",
+    "highlights": [
+      "Plusieurs stratégies selon la taille",
+      "Optimisation du nombre de coups"
+    ]
+  },
+  "en": {
+    "context": "42",
+    "tagline": "Sort two stacks in as few operations as possible.",
+    "description": "Sorting algorithms adapted to the input size, under a very limited set of operations.",
+    "highlights": [
+      "Several strategies depending on size",
+      "Move count optimization"
+    ]
+  }
+}
